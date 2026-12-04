@@ -1,9 +1,9 @@
 [versions]
-http4k = "6.65.0.0-ee"
-http4k-standards = "1.43.0.0"
+http4k = "6.67.0.0-ee"
+http4k-standards = "1.44.0.0"
 junit = "6.1.3"
 junit-platform = "6.1.3"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 typeflows = "0.34.0-beta"
 version-catalog-update = "1.1.2"
 versions = "0.67.0"
